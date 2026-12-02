@@ -6,7 +6,7 @@ Runs the whole lierc stack locally: liercd and identd from
 stream) and lierc-ingest (which logs chats and sends notifications) from
 [lierc-api](https://github.com/lierc/lierc-api),
 Postgres, nsqd, the ergo IRC server and nginx serving
-[lierc-web](https://github.com/lierc/lierc-web).
+[relaychat-web](https://github.com/lierc/relaychat-web).
 
 This is for development, not production. The production setup lives in
 relaychat-infra.
@@ -42,9 +42,9 @@ run `docker compose down -v` once to replace it.
 Editing the UI
 --------------
 
-`lierc-web` is mounted into nginx, so changes show up on reload (nginx
+`relaychat-web` is mounted into nginx, so changes show up on reload (nginx
 sends `Cache-Control: no-cache`, so the browser checks each file). There
-is no build step; the release build in lierc-web is only for deploys.
+is no build step; the release build in relaychat-web is only for deploys.
 
 Building lierc or lierc-api from source
 ---------------------------------------
