@@ -88,7 +88,7 @@ services:
   # The IRC server new signups are connected to (DEFAULT_NETWORK_* in
   # .env). Its config, accounts and certs live in the ergo volume.
   ergo:
-    image: ghcr.io/ergochat/ergo:v2.19.1
+    image: ghcr.io/ergochat/ergo:v2.19.3
     environment:
       ERGO__NETWORK__NAME: relaychat
     ports:
